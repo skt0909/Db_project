@@ -1,0 +1,15 @@
+.env
+venv/
+__pycache__/
+*.pyc
+db.sqlite3
+credentials/
+uploads/
+frontend/node_modules/
+frontend/dist/
+backend/__pycache__/
+api/__pycache__/
+.DS_Store
+*.egg-info/
+dist/
+build/
